@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KALENDÁRIUM 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{font-family:Georgia,serif;color:#f9eddb;background:#101e1b}*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#315344 0%,#142922 48%,#101b19 100%);overflow-x:hidden}body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.26;background:radial-gradient(circle at 16% 20%,#b88a45 0 1px,transparent 2px),radial-gradient(circle at 74% 46%,#e4c78a 0 1px,transparent 2px);background-size:145px 167px,203px 193px;animation:shimmer 13s ease-in-out infinite alternate}.wrap{position:relative;max-width:660px;margin:auto;padding:18px 14px 28px}.hero{position:relative;overflow:hidden;background:linear-gradient(145deg,#204936,#16382e 58%,#19372f);border:1px solid #ae8b56;color:#fff5e6;text-align:center;padding:24px 14px 27px;border-radius:20px;box-shadow:0 12px 50px #0005,inset 0 0 38px #e7b96b12;animation:rise .9s ease-out both}.hero:after{content:"";position:absolute;inset:8px;border:1px solid #e5c88f40;border-radius:14px;pointer-events:none}.hero h1{font-family:'Playfair Display',Georgia,serif;font-weight:500;font-size:clamp(20px,4.8vw,29px);line-height:1.3;letter-spacing:.055em;margin:3px 0 9px;text-shadow:0 2px 15px #0006}.hero .year{font-size:14px;letter-spacing:.28em;color:#e9d5ac;margin:0 0 5px}.ornament{display:block;width:190px;max-width:75%;height:42px;margin:5px auto 7px;filter:drop-shadow(0 0 7px #e5c88f55)}.hero p{font-style:italic;line-height:1.55;margin:0;font-size:clamp(13px,3.2vw,16px)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0}.door{position:relative;overflow:hidden;border:1px solid #b89b69;background:linear-gradient(150deg,#f9efd9,#e9d7b6);color:#254a39;border-radius:13px;min-height:116px;display:grid;grid-template-rows:18px 42px 20px;align-content:center;justify-items:center;row-gap:4px;cursor:pointer;font-family:inherit;opacity:1;box-shadow:0 5px 15px #0004,inset 0 0 0 3px #fff5df55;transition:transform .3s,box-shadow .3s,filter .3s,opacity .3s;animation:rise .65s ease-out both}.door:before{content:"";position:absolute;inset:6px;border:1px solid #a884554f;border-radius:8px;pointer-events:none}.door .symbol{font-size:17px;line-height:18px;color:#9c6f38}.door .num{font-size:30px;font-weight:bold;line-height:42px;align-self:center;font-variant-numeric:tabular-nums}.door .flourish{width:43px;height:13px;display:block;align-self:center}.door .flourish path,.door .flourish circle{stroke:#a77c46}.door:disabled{cursor:default;opacity:1}.door.past{opacity:.32!important;filter:grayscale(.42) saturate(.45) brightness(.76);box-shadow:0 2px 7px #0003;animation:pastRise .65s ease-out both!important}.door.past .num{color:#6e786b}.door.past .symbol{opacity:.55}.door.today{border:2px solid #f6d58e;box-shadow:0 0 0 2px #e9bf6555,0 0 27px #e9bf6588,inset 0 0 0 3px #fff5df77;animation:rise .65s ease-out both,todayGlow 3s ease-in-out infinite alternate}.door.today:after{content:"";position:absolute;inset:-45%;pointer-events:none;background:linear-gradient(110deg,transparent 34%,#2b9d692b 44%,#75e5a044 50%,#2b9d692b 56%,transparent 66%);transform:translateX(-110%) rotate(-8deg);animation:greenSweep 3s linear infinite;mix-blend-mode:multiply}.door:not(:disabled):hover{transform:translateY(-4px);box-shadow:0 11px 30px #0006,0 0 15px #dfbb7355}.door.special{background:linear-gradient(145deg,#b34145,#75272c);color:#fff4e5;border-color:#e0b975}.door.special .symbol{color:#f1d39a}.door.special .flourish path,.door.special .flourish circle{stroke:#eacb93}.door:focus-visible,.close:focus-visible{outline:3px solid #f2ce83;outline-offset:3px}.foot{text-align:center;color:#e7cfa6;font-size:13px;margin:20px}.overlay{position:fixed;inset:0;background:rgba(5,12,10,.94);z-index:10;display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(8px)}.overlay.open{display:flex;animation:fadeIn .25s ease-out}.modal{position:relative;background:linear-gradient(#fffaf0,#f1e5d2);color:#294e43;width:min(100%,550px);border:1px solid #cba86d;border-radius:16px;padding:25px 18px;margin:0;max-height:calc(100dvh - 32px);overflow-y:auto;box-shadow:0 25px 80px #0009;animation:modalIn .4s cubic-bezier(.2,.8,.2,1)}.close{position:absolute;right:12px;top:10px;border:0;background:#e9d9bd;border-radius:50%;width:34px;height:34px;font-size:23px;cursor:pointer}.modal h2{margin:6px 42px 15px 0}.photo{background:#efe7d9;min-height:160px;border-radius:12px;display:flex;align-items:center;justify-content:center;overflow:hidden;color:#7e6b55;text-align:center;padding:10px}.photo:has(img){padding:0}.photo img{width:100%;max-height:55vh;object-fit:contain}.story{white-space:pre-wrap;line-height:1.65;text-align:justify;text-justify:inter-word;hyphens:auto;overflow-wrap:break-word}.mediaLink{display:inline-block;margin:12px 0;color:#225f50}body.modal-open{overflow:hidden}@media(min-width:520px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@keyframes fadeIn{from{opacity:0}to{opacity:1}}@keyframes modalIn{from{opacity:0;transform:scale(.94) translateY(16px)}to{opacity:1;transform:scale(1) translateY(0)}}@keyframes shimmer{from{opacity:.13}to{opacity:.37}}@keyframes greenSweep{0%{transform:translateX(-110%) rotate(-8deg)}100%{transform:translateX(110%) rotate(-8deg)}}@keyframes pastRise{from{opacity:0;transform:translateY(15px)}to{opacity:.32;transform:translateY(0)}}@keyframes todayGlow{from{box-shadow:0 0 0 2px #e9bf6555,0 0 13px #e9bf6555}to{box-shadow:0 0 0 2px #e9bf6599,0 0 32px #e9bf65aa}}
+#gate{position:fixed;inset:0;z-index:1000;background:radial-gradient(ellipse at top,#315344,#101b19 75%);overflow:auto;display:flex;align-items:center;justify-content:center;padding:18px}#gate[hidden]{display:none}#gate .panel{width:min(100%,570px);margin:auto;text-align:center}#gate .keys{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:320px;margin:15px auto}#gate button{background:linear-gradient(145deg,#244b39,#142922);border:1px solid #cba86d;border-radius:12px;color:#f9eddb;font:26px Georgia;min-height:54px;cursor:pointer}#gate input{width:180px;text-align:center;font-size:30px;letter-spacing:10px;background:#10251d;color:#f9eddb;border:1px solid #cba86d;border-radius:10px;padding:8px}#gate .hint{color:#e9d5ac}#gate .error{min-height:24px;color:#ffb6ad}body.locked{overflow:hidden}body.locked #main{visibility:hidden}
+/* Karácsonyi belépő animációk */
+#gate{isolation:isolate;animation:fadeIn .65s ease-out both}
+#gate:before,#gate:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background-image:radial-gradient(circle,#f4d18c 0 1px,transparent 2.5px),radial-gradient(circle,#fff0c8 0 1px,transparent 3px);background-size:113px 139px,191px 173px;animation:gateStars 8s ease-in-out infinite alternate}
+#gate:after{background-size:173px 211px,251px 197px;animation:gateStars 11s ease-in-out infinite alternate-reverse}
+#gate .panel{animation:modalIn .85s cubic-bezier(.2,.8,.2,1) both}
+#gate .hero{animation:rise .9s ease-out both,gateGold 4s ease-in-out infinite alternate}
+#gate .hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#f6d58e18 48%,transparent 65%);animation:gateSweep 4s linear infinite}
+#gate button{transition:transform .18s,box-shadow .25s,background .25s;animation:rise .65s ease-out both}
+#gate button:nth-child(3n+2){animation-delay:.08s}#gate button:nth-child(3n){animation-delay:.16s}
+#gate button:active{transform:scale(.94);box-shadow:0 0 20px #e9bf65aa;background:#39684c}
+@keyframes gateStars{from{opacity:.15;background-position:0 0,0 0}to{opacity:.65;background-position:18px 35px,-22px 40px}}
+@keyframes gateGold{from{box-shadow:0 0 12px #e9bf6522}to{box-shadow:0 0 32px #e9bf6566}}
+@keyframes gateSweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){#gate,#gate:before,#gate:after,#gate .panel,#gate .hero,#gate .hero:before,#gate button{animation:none!important;transition:none!important}}
+
+#main .hero{animation:rise .9s ease-out both,gateGold 4s ease-in-out infinite alternate}
+#main .hero:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#f6d58e18 48%,transparent 65%);animation:gateSweep 4s linear infinite}
+body:before{animation:gateStars 8s ease-in-out infinite alternate;background-image:radial-gradient(circle,#f4d18c 0 1px,transparent 2.5px),radial-gradient(circle,#fff0c8 0 1px,transparent 3px)}
+#gate{padding:8px;overflow:hidden;height:100dvh}
+#gate .panel{width:min(100%,520px);margin:auto}
+#gate .hero{padding:clamp(7px,2dvh,16px) 10px}
+#gate .hero h1{font-size:clamp(14px,min(4.5vw,4dvh),24px);margin:0 0 4px}
+#gate .hero .year{font-size:12px;margin:0}
+#gate .ornament{height:clamp(14px,4dvh,30px);margin:2px auto}
+#gate .hero p{font-size:clamp(10px,min(3.2vw,2.7dvh),14px);line-height:1.3}
+#gate h2{font-size:clamp(14px,3.5dvh,21px);margin:clamp(3px,1.5dvh,12px) 0}
+#gate input{font-size:clamp(16px,4dvh,25px);padding:3px;width:150px}
+#gate .keys{gap:clamp(3px,1dvh,8px);margin:clamp(4px,1.5dvh,12px) auto;max-width:280px}
+#gate button{min-height:0;height:clamp(24px,8dvh,48px);font-size:clamp(14px,4dvh,24px)}
+#gate .error{margin:0;min-height:1.2em;font-size:12px}
+@media(max-height:350px) and (orientation:landscape){#gate .panel{display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;align-items:center;max-width:650px}#gate .hero{grid-row:1/5}#gate .keys{grid-column:2;width:100%;margin:0 auto}#gate input{margin:auto}#gate h2{margin:0}#gate .error{grid-column:2}}
+@media(prefers-reduced-motion:reduce){#main .hero,#main .hero:before,body:before{animation:none!important}}
+
+/* Kompakt mobilnézet: a belépőablakkal azonos fejléc, négy oszlop. */
+@media(max-width: 519px){
+ #main .hero{padding:clamp(7px,2dvh,16px) 10px}
+ #main .hero h1{font-size:clamp(14px,min(4.5vw,4dvh),24px);margin:0 0 4px}
+ #main .hero .year{font-size:12px;margin:0}
+ #main .ornament{height:clamp(14px,4dvh,30px);margin:2px auto}
+ #main .hero p{font-size:clamp(10px,min(3.2vw,2.7dvh),14px);line-height:1.3}
+ #main .grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0}
+ #main .door{min-width:0;min-height:96px;padding:4px 2px;grid-template-rows:16px 36px 16px;row-gap:3px}
+ #main .door .num{font-size:26px;line-height:36px}
+ #main .door .flourish{max-width:70%}
+}
+.photo{background:transparent;padding:0;border-radius:0;min-height:0}.photo img{display:block;background:transparent;border-radius:0}
+
+/* Kizárólag az új adventi fejléc */
+#main .adv-only,#gate .adv-only{padding:10px 12px;margin:0 0 8px;width:100%;}
+.adv-only .adv-art{display:block;width:100%;height:auto;max-height:110px;}
+#gate .adv-only{padding:6px 10px;}
+#gate .adv-only .adv-art{height:var(--adv-height,70px);max-height:110px;}
+@media(max-height:350px) and (orientation:landscape){#gate .adv-only{grid-column:1;grid-row:5;padding:3px;margin:0;}#gate .adv-only .adv-art{height:var(--adv-height,45px);}}
+
+/* Adventi fejlec sorrendje es belepesi tavolsag */
+#main .adv-only,#gate .adv-only{margin:8px 0 0;}
+#gate .panel{margin:0 auto auto;}
+#main .adv-only{margin-bottom:16px;}
+#gate .adv-only{margin-bottom:clamp(24px,6dvh,52px);}
+@media(max-height:350px) and (orientation:landscape){#gate .panel{margin:0 auto auto;}#gate .panel>header.hero{grid-row:1/3;grid-column:1;}#gate .adv-only{grid-row:3/5;grid-column:1;margin:4px 0 0;} }
+
+/* Kompakt adventi gyertyas fejlec, csak mobilon */
+@media(max-width: 600px), (max-height: 500px) and (orientation: landscape){
+ #main .adv-only,#gate .adv-only{padding:4px 10px;}
+ #main .adv-only .adv-art,#gate .adv-only .adv-art{max-height:58px;}
+}
+#main .adv-only:after,#gate .adv-only:after{border:none;}
+
+/* Karácsonyi idézet – csak az adventi gyertyák helyén */
+.adv-only .karacsonyi-idezet{display:none;position:absolute;left:15%;top:0;width:70%;height:100%;pointer-events:none}
+.adv-only.idezet-aktiv .adv-art{visibility:hidden}
+.adv-only.idezet-aktiv .karacsonyi-idezet{display:block}
+
+/* December 25: félig nyitott adventi ablakok */
+.door.ablak-nyitott{isolation:isolate;opacity:1!important;filter:none;animation:rise .65s ease-out both!important;background:#142922;perspective:400px}
+.door.ablak-nyitott:before{inset:5px;border:1px solid #b89b69;z-index:2}
+.door.ablak-nyitott .ablak-kep{position:absolute;inset:5px;width:calc(100% - 10px);height:calc(100% - 10px);object-fit:cover;border-radius:7px;z-index:-1}
+.door.ablak-nyitott .ablak-szarny{position:absolute;inset:5px 5px 5px 50%;background:linear-gradient(150deg,#f9efd9,#e9d7b6);border:1px solid #b89b69;border-radius:3px 7px 7px 3px;box-shadow:-5px 0 9px #0007;z-index:0;transform-origin:right center;transform:rotateY(-18deg)}
+.door.ablak-nyitott.special .ablak-szarny{background:linear-gradient(145deg,#b34145,#75272c)}
+.door.ablak-nyitott .symbol,.door.ablak-nyitott .num,.door.ablak-nyitott .flourish{position:relative;z-index:1;justify-self:end;margin-right:8%;color:#254a39;opacity:1}
+.door.ablak-nyitott.special .num,.door.ablak-nyitott.special .symbol{color:#fff4e5}
+.door.ablak-nyitott .flourish{width:30%;margin-right:8%}
+.door.ablak-nyitott:after{display:none}
+</style></head><body><main class="wrap" id="main"><header class="hero"><h1>CSALÁDI ADVENTI KALENDÁRIUM</h1><div class="year">2026</div><svg class="ornament" viewBox="0 0 340 64" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><g stroke="#D7B675" fill="none" stroke-linecap="round" stroke-width="1.5"><path d="M14 32 H326"/><path d="M34 32 l-11 -12 M46 32 l-12 12 M58 32 l-12 -16 M70 32 l-12 15 M82 32 l-12 -16 M94 32 l-12 15 M106 32 l-10 -12"/><path d="M306 32 l11 -12 M294 32 l12 12 M282 32 l12 -16 M270 32 l12 15 M258 32 l12 -16 M246 32 l12 15 M234 32 l10 -12"/><path d="M170 9 V55 M147 32 H193 M154 16 L186 48 M186 16 L154 48"/><path d="M170 9 l-5 6 M170 9 l5 6 M170 55 l-5 -6 M170 55 l5 -6 M147 32 l6 -5 M147 32 l6 5 M193 32 l-6 -5 M193 32 l-6 5"/></g><g fill="#F3DDAA"><circle cx="170" cy="32" r="3"/><path d="M124 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/><path d="M216 18 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2Z"/></g></svg><p>Egy kép, amit megőriztünk.<br>Egy történet, amit nem szeretnénk elfelejteni.</p></header><div class="grid" id="grid"></div><p class="foot">Szeretettel, a családnak ♥</p></main>
+<div class="overlay" id="overlay"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><button class="close" id="close" aria-label="Bezárás">×</button><h2 id="modal-title"></h2><div class="photo" id="photo"></div><p class="story" id="modal-story"></p><div id="media-holder"></div></section></div>
+<script>
+// ============================================================================
+//  IDE ÍRD A KÉPLINKEKET! TÖRTÉNET ÉS MÉDIA BÁRMELY NAPON.
+//  image: közvetlenül megnyitható képfájl URL-je (pl. https://.../foto.jpg)
+//  story: a kép története; sortöréshez használj \n-t vagy backtick (`) idézőjelet.
+//  media: opcionális hang- vagy videólink (ha nincs, maradjon üres: "")
+//  A linkekhez idézőjeleket használj; ne töröld a vesszőket!
+// ============================================================================
+const NAPI_TARTALOM = {
+1: {
+    image: "kepek/dec01.jpeg",
+    story: `A nyarak, amelyek örökre összekötnek ☀️🍒❤️
+
+Vannak nyarak, amelyek nemcsak a napsütés miatt maradnak emlékezetesek, hanem azért, mert tele vannak nevetéssel, szeretettel és gondtalan, együtt töltött pillanatokkal.
+
+Azok a felejthetetlen nyári szünetek, amikor a napok szinte végtelennek tűntek, és mindig akadt egy újabb játék, egy közös kaland vagy egy kis huncutság.
+
+A medenceparti pancsolások, a hatalmas vízibombacsaták, az egymás kergetése és az önfeledt bolondozások mind olyan pillanatok, amelyekből a legszebb testvéri emlékek születnek.
+
+Nem kellett messzire utazni ahhoz, hogy igazán boldog napokat töltsenek együtt, hiszen néha egy kerti medence, egy napsütéses délután és egymás társasága jelentette a világ legnagyobb örömét.
+
+Az évek során sok minden változik, de a közös élmények, a nevetések és a testvéri szeretet olyan kincsek, amelyeket senki sem vehet el tőlük.
+
+És persze a nagy pancsolások, vízibombázások és játékok között néha arra is jutott egy kis idő, hogy a frissen szedett cseresznyéből elropogtassanak néhány szemet. 🍒😄
+
+Mert a legszebb emlékek sokszor nem a nagy eseményekből születnek, hanem az ilyen egyszerű, boldog pillanatokból.`,
+    media: ""
+},
+2: {
+    image: "kepek/dec02.jpeg",
+    story: `Hajdúszoboszló – A hely, ahová mindig jó visszatérni ☀️💦❤️
+
+Vannak helyek, amelyek sokkal többet jelentenek egy egyszerű nyaralásnál, mert az évek során a család történetének részévé válnak. Hajdúszoboszló pontosan ilyen hely, ahová mindig öröm visszatérni, és ahol szinte minden medencéhez, minden sétához és minden napsütéses délutánhoz kötődik egy kedves emlék.
+
+Kristóf már 16 éve, Dorka pedig 14 éve, egészen egyéves kora óta jár ide, így szinte a szemünk előtt nőtt fel velük együtt ez a sok-sok közös nyaralás.
+
+A gondtalan pancsolások, a nagy csúszdázások, a közös nevetések és az együtt töltött családi pillanatok mind olyan élmények, amelyeket soha nem lehet elfelejteni.
+
+És ott van az a bizonyos szállodai illat, amely annyira összefonódott ezekkel a nyaralásokkal, hogy elég csak egy pillanatra Hajdúszoboszlóra gondolni, és szinte újra érezni lehet. Mintha az ismerős folyosók, a reggeli készülődések és a nyári napok izgalma egyetlen pillanat alatt visszatérnének.
+
+Mert Hajdúszoboszló számunkra már régen nem csupán egy úti cél, hanem egy darabka otthon, tele nevetéssel, szeretettel és felejthetetlen emlékekkel.
+
+És talán éppen ez a legszebb benne: akárhányszor visszatérünk, nemcsak egy újabb nyaralás kezdődik, hanem egy újabb közös emlék születik. ❤️`,
+    media: ""
+},
+3: {
+    image: "kepek/dec03.jpeg",
+    story: `Anya és lánya – Közös lépések, közös titkok 👩‍👧❤️
+
+Anya és lánya között különleges kötelék van, amelyet a közös élmények, a bizalom és a szeretet tesz igazán értékessé. A nagy shoppingolások, az együtt töltött tanulási percek, a közös futóversenyek, emlékek és az együtt megszerzett érmek mind olyan emlékek, amelyekre mindig jó lesz visszagondolni. Két egymást követő rajtszám, két érem, két mosoly és egy közös siker.
+
+És persze ott vannak az esténkénti közös beszélgetések, a nagy nevetések, a féltve őrzött csajos titkok, amelyekről apának és Kristófnak talán jobb, ha nem is kell mindent tudnia. Az esti beszélgetéseket, pillanatokat pedig olykor egy-egy elszabaduló „békegalamb” teszi igazán vidámabbá.
+
+Ahogy telnek az évek, a kislányból nagylány lesz, de az együtt töltött pillanatok értéke és az egymás iránti szeretet megmarad. Mert az élet legszebb futóversenyén nem az érem a legnagyobb jutalom, hanem az, hogy van kivel együtt megtenni az utat, amely út igazából már az anyaméhben elkezdődött. ❤️`,
+    media: ""
+},
+4: {
+    image: "kepek/dec04.jpeg",
+    story: `Budapest – Nyári kalandok és felejthetetlen élmények ☀️🎭❤️
+
+A budapesti nyári kiruccanások mindig különleges helyet foglalnak el a családi emlékeink között. Ezek a közös programok tele voltak vidámsággal, felfedezéssel és olyan apró pillanatokkal, amelyekre még hosszú évek múltán is mosolyogva gondolunk vissza.
+
+Ki tudná elfelejteni a Limbó hintózást? A közös tekeréseket, a nyári napsütést és a gondtalan nevetéseket? Dorka a vagány kis napszemüvegében, Kristóf pedig a kormány mellett – már maga a fénykép is visszaad valamit azoknak a nyaraknak a hangulatából.
+
+A budapesti kirándulásokhoz a színházi élmények is hozzátartoztak. Az előadások előtti izgatott várakozás, a színház varázslatos hangulata és a közösen átélt történetek mind gazdagították a családi emlékeinket. Illetve a jó hangulatú augusztus 20.-i programok vagy amikor éppen külföldi, balatoni útunkat hosszabítottuk meg egy kis budapesti kiruccanással. De nem hagyhattuk ki sokszor a Fővárosi Nagycirkuszt sem. Nehezen feledjük az ámulatba ejtő állati produkciókat, artistákat és a jellegzetes spagettit dobáló Henry bohócot aki 2025 - ben 15 év elteltével tért vissza Magyarországra. 🤡
+
+Milyen jó lenne néha visszaülni abba a piros hintóba, és egy kicsit visszatekerni az időt. Budapest számunkra nemcsak a fővárost jelenti, hanem a gyerekkor egy jellegzetes darabját, a közös kalandokat és az együtt töltött idő felbecsülhetetlen értékét. ❤️`,
+    media: ""
+},
+  5: {
+    image: "kepek/dec05.jpeg",
+    story: `Apa és fia – Közös utak, közös emlékek ❤️
+
+Apa és fia között is különleges kötelék szövődik az együtt töltött évek során. A közös kertészkedések, a virágültetések, a kisebb-nagyobb munkák és az együtt töltött délutánok mind olyan értékes pillanatok, amelyek észrevétlenül erősítik ezt a kapcsolatot. Milyen jó visszagondolni azokra az időkre, amikor még ugyanolyan ingben, egymást átkarolva mosolyogtunk a fényképezőgépbe.
+
+A balatoni közös kerékpározások, a hosszú kilométerek, a fárasztó tekerések és a görögországi Szamária-szurdok meghódítása azonban egészen különleges helyet foglalnak el az emlékeink között. A sziklás ösvényeken megtett lépések, a kihívások leküzdése, a fáradtság és a célba érkezés öröme mind arra emlékeztetnek, milyen jó érzés együtt teljesíteni valamit.
+
+A közösen megtett kilométerek, a balatoni tekerések és a krétai hegyek között átélt kalandok emléke örökre szívünkben maradnak. Mert az élet legszebb utazásain nem az számít, milyen messzire jutunk, hanem az, hogy kivel tehetjük meg az utat. ❤️`,
+    media: ""
+},
+  6: {
+    image: "kepek/dec06.jpeg",
+    story: `Kréta – Az első közös repülés, egy felejthetetlen családi kaland
+
+Az első közös repülőutunk egészen különleges helyet foglal el a családi emlékeink között. Az indulás előtti izgalom, a felszállás pillanata, a felhők fölötti utazás és egy addig ismeretlen világ felfedezésének öröme mind hozzátartoztak ehhez a felejthetetlen nyaraláshoz. Négyen együtt indultunk útnak, hogy felfedezzük Kelet-Kréta csodálatos világát.
+
+A kristálytiszta tenger, a napsütötte tájak, a görög kultúra, a knósszoszi palota történelmi emlékei és a közös felfedezések minden napra tartogattak valami újat. A kirándulások, az ismeretlen helyek, az új ízek és a közösen átélt kalandok olyan élményekkel gazdagítottak bennünket, amelyekre még hosszú évek múltán is örömmel gondolunk vissza.
+
+Ez az utazás nemcsak egy új ország megismerését jelentette, hanem egy új fejezet kezdetét is a családunk közös történetében. Azóta sok szép helyre eljutottunk, de az első közös repülés emléke mindig különleges marad. Mert a világ bármely pontján járhatunk, a legszebb úti cél mindig az, ahol mind a négyen együtt lehetünk. ❤️`,
+    media: ""
+},
+7: {
+    image: "kepek/dec07.jpeg",
+    story: `Egy közös tanév – Kéz a kézben az élet útján 🎒❤️
+
+Különleges tanévkezdés volt ez a családunk életében. Kristóf már a nyolcadik osztályba készült, Dorka pedig izgatottan lépett be az elsősök világába. Míg egyikük az általános iskolás évek végéhez közeledett, a másik éppen csak elindult ezen az úton. Egy közös tanév, amikor a nagy testvér már jól ismerte azt a világot, amely a kishúga számára még tele volt újdonságokkal és izgalmakkal.
+
+Milyen megnyugtató érzés lehetett Dorkának, hogy ott van mellette a bátyja, akihez bármikor fordulhatott, aki útba igazíthatta, segíthette és bátoríthatta. Ez a fénykép gyönyörűen őrzi a testvéri szeretetet: azt a mosolyt, azt a bizalommal teli tekintetet és azt az egymásba kapaszkodó két kezet, amely minden szónál többet mond.
+
+Mert bármerre is vezet az élet, a testvéri szeretet olyan kötelék, amelyet sem az idő, sem a távolság nem szakíthat el. ❤️`,
+    media: ""
+},
+8: {
+    image: "kepek/dec08.jpg",
+    story: `Nyolcadikos bál – Egy korszak vége, egy új kezdet ❤️
+
+Mintha csak tegnap lett volna, hogy Dorka először lépte át az iskola kapuját, apró kezében az iskolatáskával. Aztán szinte észrevétlenül elrepült nyolc esztendő, és elérkezett a nyolcadikos bál, majd a ballagás ideje. Az egykori kislány gyönyörű, fehér ruhában állt előttünk, és mi büszkén ünnepeltük életének ezt a fontos mérföldkövét.
+
+A báli készülődés, az ünnepi hangulat, a tánc és a közös családi fényképek mind egy különleges időszak emlékeit őrzik. A ballagással lezárult a gyermekkor egy meghatározó fejezete, és kezdetét vette egy új, lehetőségekkel, álmokkal és kihívásokkal teli időszak.
+
+Mert a gyermekek életének minden új mérföldköve egyben a család közös történetének is egy új, értékes fejezete. ❤️`,
+    media: ""
+},
+9: {
+    image: "kepek/dec09.jpg",
+    story: `Siófok – Balatoni nyarak, közös élmények ☀️🌊❤️
+
+Mi jut eszünkbe Siófokról? A közös családi nyaralások, a Hotel Lidó, a Petőfi sétány nyüzsgő nyári hangulata, a balatoni napsütés, a hosszú esti séták és a gondtalan fürdőzések. Az Aranypart Kempingben töltött közös sátrazás pedig valami egészen más, újabb kalandot jelentett mind a négyünk számára. A szállodai kényelem után a sátorozás szabadsága, a természet közelsége és a kempingezés sajátos hangulata új élményekkel gazdagította családunk közös emlékeit.
+
+A sekély balatoni vízben való önfeledt futás, a lépteink nyomán magasba csapódó víz, a napfényben csillogó vízcseppek, a körülöttünk szétterülő hullámok és a vidám nevetések. A homokba rajzolt szívek és feliratok, a közös játékok, a strandolások és az együtt töltött, gondtalan nyári napok mind hozzátartoztak ezekhez a felejthetetlen nyaralásokhoz.
+
+Siófok számunkra nem csupán egy nyaralóhely, hanem családunk közös történetének egyik kedves helyszíne, ahová gondolatban mindig jó visszatérni. A homokba írt betűket idővel eltüntették a hullámok, de az ott átélt élmények megmaradtak.
+
+Mert a homokba írt emlékeket elmoshatja a víz, de a szívünkbe írt pillanatokat az idő sem törölheti ki. ❤️`,
+    media: ""
+},
+10: {
+    image: "kepek/dec10.jpg",
+    story: `Testvéri szeretet – Egy ölelés, amely mindennél többet mond ❤️
+
+Vannak fényképek, amelyekhez szinte nincs is szükség szavakra. Ez is egy ilyen pillanat. Két önfeledten mosolygó arc, egy szeretettel teli ölelés és a gyermeki boldogság őszinte megnyilvánulása. Egy apró emlék azokból az évekből, amikor a közös játék, a nevetés, a bolondozás és az egymáshoz bújás a mindennapok természetes része volt.
+
+Persze a testvérek életében is akadnak kisebb viták, csipkelődések és nézeteltérések, de éppen ezektől válik igazán különlegessé a kapcsolatuk. A közösen megélt gyermekkor, a számtalan vidám pillanat és az együtt őrzött emlékek olyan láthatatlan köteléket teremtenek, amely végigkíséri őket az életük során.
+
+Mert a testvér az, akivel nemcsak a gyermekkor emlékein osztozunk, hanem életünk történetének egy darabján is. ❤️`,
+    media: ""
+},
+11: {
+    image: "kepek/dec11.jpg",
+    story: `Ballagás – Búcsú a középiskolás évektől, indulás a nagybetűs élet felé 🎓❤️
+
+Újabb meghatározó mérföldkőhöz érkezett családunk története: Kristóf középiskolai ballagásához. Az első iskolai évektől hosszú út vezetett idáig, tele élményekkel, kihívásokkal, sikerekkel és tapasztalatokkal. Az egykori kisiskolásból fiatal felnőtt lett, aki előtt egyre több lehetőség és önálló döntés áll.
+
+A virágok, az ünnepi öltözék, a feldíszített iskola és a búcsú pillanatai különleges hangulatot teremtettek. Ismét együtt álltunk négyen, hogy közösen ünnepeljük az elért eredményeket és egy új életszakasz kezdetét.
+
+A középiskolás évek lezárultak, de az ott szerzett tudás és emlékek tovább élnek. Az önállósodás, az új célok és a saját út megtalálása már a következő fejezet részei.
+
+Mert a ballagás nem csupán búcsú attól, ami elmúlt, hanem reményteli indulás mindaz felé, ami még előttünk áll. ❤️`,
+    media: ""
+},
+12: {
+    image: "kepek/dec12.jpg",
+    story: `Egy lány a zongoránál – A szorgalom és a kitartás dallamai 🎹🎶❤️
+
+Egy apró kislány a zongoránál, aki még csak ismerkedett a hangjegyek világával. Dorci életének hét és fél éven át meghatározó része volt a zongorázás. A gyakorlások, az új zeneművek megtanulása, a számtalan arany- és kiemelt arany minősítés, a fellépések előtti izgalmak és a sikerélmények nemcsak a zene szeretetére, hanem türelemre, kitartásra és fegyelemre is tanították.
+
+Az iskolai évek alatt a zongorázás mellett drámafoglalkozásokra is járt, és sikeresen megszerezte a középfokú nyelvvizsgát. Szorgalma és kitartása mellett társai iránti figyelmessége és segítőkészsége is példaértékű volt. Mindezek méltó elismeréseként megkapta a Mezei Zsófia-díjat. Különleges büszkeség ez családunk számára.
+
+Ez a fénykép nemcsak egy zongorafellépés emlékét őrzi, hanem annak a hosszú útnak egy kedves pillanatát is, amelyen a gyermeki kíváncsiságból szorgalom, kitartás és értékes emberi tulajdonságok bontakoztak ki.
+
+Mert az élet legszebb dallamait nem csupán a tehetség, hanem a szorgalom, a kitartás és a mások iránti szeretet hangjai alkotják. ❤️`,
+    media: ""
+},
+13: {
+    image: "kepek/dec13.jpg",
+    story: `Adventi várakozás – Apró gyertyák, nagy élmények 🕯️🎄❤️
+
+Az adventi időszak mindig különleges hangulatot varázsolt az otthonunkba. A vasárnapi gyertyagyújtások, a karácsony közeledtének izgalma és az együtt töltött meghitt esték családunk kedves hagyományai közé tartoztak. Minden újabb meggyújtott gyertya azt jelezte, hogy egy héttel közelebb kerültünk a várva várt ünnephez.
+
+Dorkának ekkor még a gyertyák megszámolása is komoly feladatot jelentett. Apró ujjain próbálta mutatni, hány gyertya ég már az adventi koszorún, miközben Kristóf mosolyogva figyelte kishúga igyekezetét. A számolni tanulás, a gyermeki kíváncsiság és a közös várakozás egyetlen kedves pillanatban találkozott.
+
+Azóta sok adventi gyertya fénye lobbant fel otthonunkban, a közös gyertyagyújtások és azok régebbi emléke azonban ma is ugyanolyan melegséggel tölti el a szívünket.
+
+Mert az advent igazi varázsa nem csupán a karácsony eljövetelében, hanem az együtt megélt várakozás apró örömeiben rejlik. ❤️`,
+    media: ""
+},
+14: {
+    image: "kepek/dec14.jpg",
+    story: `Egy felejthetetlen előadás – Váratlan meglepetés 🎭🏅❤️
+
+Kristóf az általános iskolás évei alatt drámafoglalkozásokra is járt. Nyolcadik osztályban különleges lehetőséget kapott: ő alakíthatta az előadás főszereplőjét, egy kissé bolondos fiút. A próbák, a szerep megformálása és a színpadi szereplés izgalma önmagában is emlékezetessé tette ezt az időszakot. Az előadás napja azonban egy váratlan meglepetést is tartogatott.
+
+Még az előadás előtt átvehette a Mezei Zsófia-díjat, amellyel nyolc éven át tanúsított szorgalmát, példamutató magatartását és társaihoz való pozitív, segítőkész hozzáállását ismerték el.
+
+Mert az életben nemcsak az számít, hogy milyen eredményeket érünk el, hanem az is, hogy közben milyen emberré válunk, és hogyan fordulunk mások felé. ❤️`,
+    media: ""
+},
+15: {
+    image: "kepek/dec15.jpg",
+    story: `Anya és fia – egy különleges kötelék ❤️
+
+2016-ban készült ez a kedves anyák napi fénykép, amely mögött megannyi közös élmény és szeretettel teli emlék húzódik meg.
+
+A sok együtt töltött tanulás, az iskolai feladatokban nyújtott segítség, a türelem, a biztatás, az uzsonnásdobozba szeretettel csomagolt finomságok. És persze azok a kettesben megtett, „titkos” budapesti utak.
+
+Azóta sok év eltelt, a kisfiú felnőtt, és egyre inkább a saját útját járja. De az otthon biztonsága, anya gondoskodása és szeretete mit sem változott. Jó tudni, hogy van egy hely, ahová mindig haza lehet térni, ahol várják, ahol meghallgatják, és ahol mindig jut valami finom ennivaló is.
+
+S bár az élet egyre messzebbre visz bennünket a gyermekkorunktól, anya ölelésében mindig ott marad egy darabka abból a világból, ahol még minden olyan egyszerű, gondtalan és biztonságos volt. ❤️`,
+    media: ""
+},
+16: {
+    image: "kepek/dec16.jpg",
+    story: `Kréta – második közös repülős nyaralásunk ❤️
+
+Második közös repülőutunk is Kréta szigetére vezetett. A nyaralás egyik emlékezetes helyszíne Chania volt, amelynek hangulatos velencei kikötője, színes épületei, szűk óvárosi utcái és mediterrán hangulata magával ragadott bennünket. Ez a családi fénykép is a festői kikötőben készült, a háttérben a város jellegzetes, kupolás mecsetével.
+
+A nyaralás egyik különleges élménye a Szamária-szurdok bejárása volt, amely ezúttal apa–fia program lett. A mintegy 16 kilométeres túra, a hatalmas sziklafalak és a lenyűgöző természeti környezet igazi kihívást és felejthetetlen közös kalandot jelentett. Amíg a fiúk a kilométereket gyűjtötték, anya és lánya a szálláson maradtak, és egy kis közös pancsolással, pihenéssel töltötték a napot. Így mindenkinek jutott a saját kedvére való élményből.
+
+Azóta sok nyár elmúlt, de a krétai napsütés, a tenger kékje és az együtt töltött napok emléke ma is velünk él. Mert az utazások egyszer véget érnek, de amit közben egymásnak és egymástól kaptunk, azt egy életen át magunkkal vihetjük. ❤️`,
+    media: ""
+},
+18: {
+    image: "kepek/dec17.jpg",
+    story: `Apa és lánya – egy pillantás, amely mindent elmond ❤️
+
+Vannak fényképek, amelyekhez szinte nem is kellenek szavak. Ahogyan ez a pici lány felnéz apára, és ahogyan apa mosolyogva visszanéz rá, abban benne van egy különleges kapcsolat kezdete. A szeretet, a bizalom és a biztonság érzése. Egy apa számára a kislánya érkezésével egy egészen új világ nyílik meg. A közös játékok, a bolondozások, a nagy nevetések, a közös kalandok és az apró összekacsintások mind-mind ennek a kapcsolatnak a részévé válnak.
+
+Mindig hozott számunkra friss zöldségeket és gyümölcsöket, az évszaknak megfelelően. Nyáron az édes, lédús dinnyét, ősszel a finom szőlőt, körtét és kakiszilvát, télen pedig a narancsot és a mandarint. Valahogy mindig sikerült a legfinomabbakat kiválasztania. És ki tudja, talán ezek a hazahozott vitaminok is hozzájárultak ahhoz, hogy ilyen szép nagylány lettem. 😊
+
+Az idő azonban észrevétlenül múlik. A kislány, aki egykor még olyan könnyedén elfért apa karjában, lassan nagylánnyá cseperedik. Már saját véleménye, álmai és tervei vannak.
+
+Eljön majd az idő, amikor már nem apa kezét fogva fedezi fel a világot, hanem a saját útját járja. De bárhová is sodorja az élet, mindig lesz valaki, aki ugyanolyan vidáman néz rá, mint azon a régi fényképen. ❤️`,
+    media: ""
+},
+
+17: {
+    image: "kepek/dec18.jpg",
+    story: `Mikulásra várva – A mi kis Télapónk 🎅❤️
+
+Úgy látszik, a mi kis Télapónk igencsak elfáradt az ajándékok szétosztásában. A piros mikulásruha, a rénszarvasos zokni és a szőnyegen elnyúló aprócska kislány látványa ma is mosolyt csal az arcunkra. A fényképhez készült mókás versike pedig még kedvesebbé teszi ezt az emléket.
+
+Milyen szép időszak volt, amikor még a Mikulás érkezése igazi izgalmat jelentett! A gondosan megtisztított csizmák az ablakban, a Mikulásnak tanult dalocskák, az esti várakozás és a reggeli öröm, amikor kiderült, milyen finomságokat rejtettek a piros csomagok. Egy alkalommal pedig a Mikulás személyesen is bekopogott hozzánk, méghozzá olyan ijesztően, hogy a nagy várakozásból hirtelen hatalmas megszeppenés lett.
+
+Azóta kinőttük a kis mikulásruhát, és már a csizmák is jóval nagyobbak lettek. De milyen jó, hogy ezek a régi fényképek megőriztek nekünk valamit abból a csodálatos időből, amikor egyetlen decemberi éjszaka is tele volt varázslattal. ❤️`,
+    media: ""
+},
+19: {
+    image: "kepek/dec19.jpg",
+    story: `A nagymamai szeretet – Gyermekkorunk pillanatai ❤️
+
+Milyen szerencsések voltunk, hogy mindkét nagymamánkkal olyan sok időt tölthettünk együtt! Gyermekkorunk nyári szünetei elképzelhetetlenek voltak nélkülük. A hosszú, gondtalan nyári napok, a sok közös játék, a nevetések, a finom falatok és az együtt töltött délutánok mind-mind szép emlékként élnek bennünk. Akkor még nem tudtuk, milyen nagy ajándék az a rengeteg idő, türelem és szeretet, amit tőlük kaptunk.
+
+A nagymamák mellett valahogy mindig másképpen telt az idő. Több idő jutott a játékra, a beszélgetésre, és talán egy kicsivel több mindent is megengedtek nekünk. Az ő szeretetük, gondoskodásuk és féltő figyelmük is hozzájárult ahhoz, hogy ilyen szép és boldog gyermekkorunk lehetett. Ahogy telnek az évek, egyre inkább felértékelődnek ezek az emlékek. Ma már tudjuk, hogy azok az egyszerű, együtt töltött nyári napok életünk értékes ajándékai közé tartoznak.
+
+Bárcsak egyetlen délutánra újra azok a kisgyerekek lehetnénk, akik gondtalanul játszottak a nagyikkal, és akiknek a nyári szünet még végtelennek tűnt. Akkor még nem gondoltunk arra, hogy egyszer mennyire fogunk vágyakozni ezek után az egyszerű, szeretettel teli pillanatok után. Ma már tudjuk, hogy nemcsak a gyermekkorunk volt szép, hanem azok tették igazán széppé, akik szeretettel vettek körül bennünket. 
+
+Bár az időt nem tudjuk visszaforgatni, a nagymamáink ölelésének melegét, hangjukat, mosolyukat és a velük töltött nyarak boldogságát örökre a szívünkben őrizzük. Mert egy darabka abból, akik ma vagyunk, az ő szeretetükből született. ❤️`,
+    media: ""
+},
+  20: {
+    image: "kepek/dec20.jpeg",
+    story: `Kakaós reggelek és pizsipartik 🎄
+
+A karácsonyi szünetben valahogy minden másképp alakult. A reggelek ráérősen indultak, nem kellett korán kelni, nem kellett sehová sietni. Ébredés után jöhetett a finom reggeli kakaó, természetesen a karácsonyi, hóemberes üvegekből.
+
+A kakaózás után következhetett egy kis tévézés, mesenézés, játék, az öltözködés pedig ráért később is. Sőt, néha még az is elmaradt, és a napból egy igazi, egész napos pizsiparti lett.
+
+A karácsonyi szünet a sok pihenésről, a lustálkodásról, a közös nevetésekről és az együtt töltött időről szólt. Ilyenkor még az órának sem volt különösebb jelentősége.
+
+Hiszen a karácsonyi szünetben a pizsama is ünnepi viselet, a kakaó is ünnepi ital, és a semmittevés is tökéletes program. ❤️`,
+    media: ""
+},
+
+21: {
+    image: "kepek/dec21.jpeg",
+    story: `Anya mellett minden egy kaland ❤️
+
+A gyermekkori élmények attól is különlegesek, hogy kivel lehet megélni őket. Anya nemcsak a hétköznapok gondoskodó szereplője volt, hanem a játékok, a bolondozások és a közös kalandok részese is.
+
+Legyen szó pancsolásról, kirándulásról vagy közös játékról, anya mellett mindig ott volt a biztonság érzése. Lehetett bátran felfedezni a világot, új dolgokat kipróbálni, nevetni és önfeledten gyereknek lenni.
+
+Ezek a közös élmények és apró pillanatok erősítették azt a különleges köteléket, amely egy édesanyát a gyermekeihez fűzi.
+
+Az évek múlásával a gyerekek felnőnek, a közös játékok megváltoznak, de az együtt megélt pillanatok emléke megmarad.
+
+Mert egy anya nemcsak utat mutat a világban, hanem egy darabon kézen fogva, nevetve és játszva együtt is járja azt a gyermekeivel. ❤️`,
+    media: ""
+},
+
+22: {
+    image: "kepek/dec22.jpg",
+    story: `Kéz a kézben, álomországban ❤️
+
+A kistestvér érkezésével a közös pihenések is egészen különlegesek lettek. A nagytesó odafeküdt a pici mellé, és még az elalváshoz is fontos volt a másik közelsége.
+
+Egy apró babakéz és egy óvó testvéri kéz találkozása. Nem kellettek szavak, mesék vagy játékok, elég volt egymás mellett lenni. A közös szundikálás a testvéri összetartozás egyik legkedvesebb pillanata lett.
+
+Milyen érdekes, hogy ekkora korkülönbséggel is megtalálták a közös nyelvet, pedig a legkisebb még beszélni sem tudott.
+
+A testvéri szeretethez ugyanis nem mindig kellenek szavak. Néha egyetlen kézfogás is mindent elmesél. ❤️`,
+    media: ""
+},
+
+23: {
+    image: "kepek/dec23.jpeg",
+    story: `Apa mellett bátran felfedezhető a világ ❤️
+
+A gyermekkori kalandokhoz hozzátartoznak azok a pillanatok is, amikor apa együtt játszik, nevet és bolondozik a gyermekeivel. Nemcsak óvó és gondoskodó szülő, hanem igazi társ a közös élményekben.
+
+Legyen szó pancsolásról, kirándulásról vagy egy új kihívásról, apa mellett bátrabban lehetett nekivágni az ismeretlennek. Az erős karok biztonságot nyújtottak, a közös játékok pedig önfeledt vidámságot hoztak a mindennapokba.
+
+Ezekből az együtt megélt pillanatokból épült a bizalom és az a különleges kötelék, amely egy édesapát a gyermekeihez fűzi.
+
+Az évek múlásával a gyerekek egyre önállóbbá válnak, de az apai szeretet, a bátorítás és a közös élmények emléke továbbra is elkíséri őket.
+
+Mert egy édesapa nemcsak megtanítja gyermekeit arra, hogyan álljanak meg a saját lábukon, hanem addig is örömmel merül el velük a gyerekkor világában. ❤️`,
+    media: ""
+},
+
+24: {
+    image: "kepek/dec24.jpg",
+    story: `Az első karácsony négyesben 🎄❤️
+
+2011 karácsonya különleges helyet foglal el a családi emlékek között. Ez volt az első olyan karácsony, amikor már négyen ünnepeltek a feldíszített fenyőfa mellett.
+
+A legkisebb családtag még csak ismerkedett a karácsony varázsával, a nagyobbik viszont már izgatottan várhatta a Jézuska érkezését, a csillogó fényeket és a fa alatt megbújó ajándékokat.
+
+Az ünnepi napok a meghittségről, az együttlétről, a közös filmezésekről és a nagy pihenésekről szóltak. Ilyenkor háttérbe szorultak a hétköznapi teendők, és minden eddiginél fontosabbá vált a családdal töltött idő.
+
+Ez a fénykép egy új fejezet kezdetét is őrzi: az első közös karácsonyt négyesben, amelyet aztán még sok-sok együtt töltött ünnep követett.
+
+Abban az évben a legszebb ajándékot már nem a karácsonyfa alatt kellett keresni. Ott voltak egymás karjaiban.
+
+Mert a karácsony igazi varázsa nem abban rejlik, hogy mi kerül a fa alá, hanem abban, hogy kik állnak körülötte. ❤️
+
+Békés, boldog, szeretetben gazdag karácsonyt! 🎄✨`,
+    media: ""
+},
+};
+// ARCHÍVUM – állandó december 25-i állapot; mind a 24 ablak megtekinthető.
+const grid=document.getElementById('grid'), overlay=document.getElementById('overlay');
+let active=null,previousFocus=null;
+function napAllapot(d){return 'past';}
+function nyitottAblakMod(){return true;}
+function ablakStilus(b,d){
+  if(!nyitottAblakMod())return;
+  b.classList.add('ablak-nyitott');
+  const item=NAPI_TARTALOM[d]||{};
+  if(item.image){const img=document.createElement('img');img.className='ablak-kep';img.alt='';img.src=item.image;img.onerror=()=>img.remove();b.prepend(img);}
+  const szarny=document.createElement('span');szarny.className='ablak-szarny';szarny.setAttribute('aria-hidden','true');b.prepend(szarny);
+}
+function nyithato(d){return true;}
+function render(){grid.replaceChildren();for(let d=1;d<=24;d++){
+  const status=napAllapot(d),enabled=nyithato(d);
+  const b=document.createElement('button');b.type='button';b.className='door '+status+(d===24?' special':'');b.disabled=!enabled;
+  b.style.animationDelay=`${Math.min(d*24,550)}ms`;
+  const symbol=document.createElement('span');symbol.className='symbol';symbol.setAttribute('aria-hidden','true');symbol.textContent=d===24?'✦':'✧';
+  const number=document.createElement('span');number.className='num';number.textContent=d;
+  const ornament=document.createElementNS('http://www.w3.org/2000/svg','svg');ornament.setAttribute('class','flourish');ornament.setAttribute('viewBox','0 0 50 15');ornament.setAttribute('aria-hidden','true');ornament.innerHTML='<path d="M2 8 H15 Q21 0 25 8 Q29 16 35 8 H48 M11 4 Q17 12 22 8 M39 4 Q33 12 28 8" fill="none" stroke-width="1.3" stroke-linecap="round"/><circle cx="25" cy="8" r="1.7" fill="none" stroke-width="1.1"/>';
+  b.append(symbol,number,ornament);ablakStilus(b,d);
+  b.setAttribute('aria-label',`December ${d}. ${status==='today'?'Mai ablak, megnyitás':status==='past'?'Korábbi nap, megnyitás':(enabled?'Tesztüzem, megnyitás':'Még nem nyitható')}`);
+  if(enabled)b.addEventListener('click',()=>show(d));grid.append(b);
+}}
+function show(d){if(!nyithato(d))return;active=d;previousFocus=document.activeElement;document.getElementById('modal-title').textContent=`December ${d}.`;const photo=document.getElementById('photo'),story=document.getElementById('modal-story'),media=document.getElementById('media-holder');photo.replaceChildren();media.replaceChildren();const item=NAPI_TARTALOM[d]||{};if(item.image){const img=document.createElement('img');img.src=item.image;img.alt=`December ${d}. családi fényképe`;img.onerror=()=>{photo.textContent='A kép nem tölthető be. Ellenőrizd a kódban megadott linket.'};photo.append(img);}else photo.textContent='Ide kerül a családi fénykép';story.hidden=!item.story;story.textContent=item.story||'';if(item.media){const a=document.createElement('a');a.href=item.media;a.target='_blank';a.rel='noopener noreferrer';a.className='mediaLink';a.textContent='▶ Hangüzenet vagy videó megnyitása';media.append(a);}overlay.classList.add('open');document.body.classList.add('modal-open');document.getElementById('main').inert=true;document.getElementById('close').focus();}
+function close(){overlay.classList.remove('open');document.body.classList.remove('modal-open');document.getElementById('main').inert=false;active=null;if(previousFocus)previousFocus.focus();}
+document.getElementById('close').addEventListener('click',close);overlay.addEventListener('click',e=>{if(e.target===overlay)close()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&active!==null)close();if(e.key==='Tab'&&active!==null){e.preventDefault();document.getElementById('close').focus();}});
+render();
+</script></body></html>
